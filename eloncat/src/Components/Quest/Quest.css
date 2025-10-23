@@ -1,0 +1,58 @@
+.Quest-flex-box-containet{
+    background: url(../../Images/bottom-bg.png);
+    background-repeat: no-repeat;
+    margin: auto;
+    width: 80%;
+    border: 1px solid #8800ff;
+    border-radius: 20px;
+    height: 400px;
+    display: flex;
+    position: relative;
+    margin-bottom: 4rem;
+    justify-content: end;
+}
+.Quest-title{
+    color: #fff;
+    font-size: 4.5rem;
+    text-align: center;
+    margin-top: 5rem;
+}
+.Quest-right-content{
+    width: 37%;
+    background: #150e1b;
+    border: 1px solid rgb(0, 140, 140);
+    border-radius: 20px;
+    padding: 20px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+  .Quest-right-content p{
+    color: #fff;
+    font-size: 16px;
+    line-height: 26px;
+}
+.Quest-right-content button{
+    cursor: pointer;
+    background: #ff6600;
+    border-radius: 50px;
+    width: 100%;
+    padding: 13px;
+    color: #fff;
+    font-weight: bolder;
+    font-size: 17px;
+    border: none;
+}
+@media (max-width:1024px) {
+    .Quest-flex-box-containet{
+        flex-direction: column;
+        background-size: cover;
+    }
+    .Quest-right-content{
+        position: absolute;
+        top: 250px;
+        left: 20%;
+        width: 50%;
+    }
+}

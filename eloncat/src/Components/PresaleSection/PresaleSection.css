@@ -1,0 +1,310 @@
+.PresaleSection-main{
+    display: flex;
+    justify-content: center;
+    margin-top: 6rem;
+}
+.presale-container {
+    background: url(../../Images/bord.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 470px;
+    height: 700px;
+  }
+
+  .presale-timer-container {
+    color: white;
+    /* padding: 20px; */
+    font-family: Arial, sans-serif;
+  }
+  
+  .presale-timer-title {
+    text-align: center;
+    /* margin-bottom: 20px; */
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+  }
+  .presale-tier-1{
+    color: rgb(111, 255, 0);
+    display: flex;
+    align-items: center;
+    font-style: italic;
+    font-size: 30px;
+    gap: 10px;
+  }
+  .presale-tier-1 img{
+    width:40px;
+  }
+  
+
+  /* Timer */
+
+  .presale-timer-container {
+    background-color: black;
+    color: white;
+    /* padding: 20px; */
+    font-family: Arial, sans-serif;
+  }
+  
+  .presale-timer-title {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .presale-timer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 15px;
+  }
+  .presale-timer-colon{
+    font-size: 30px;
+    font-weight: bolder;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  }
+  
+  .presale-timer-digit {
+    background: url(../../Images/hexagon.png);
+    background-size: 60px;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+    /* border-radius: 50%; */
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  .presale-tier {
+    text-align: center;
+    /* margin-bottom: 20px; */
+    font-size: 18px;
+  }
+  
+  .presale-stats {
+    text-align: center;
+    /* margin-bottom: 20px; */
+    font-size: 20px;
+    border: .1px solid #002f69;
+    padding: 10px;
+    border-radius: 20px;
+  }
+  .presale-stats-bold{
+    font-weight: bolder;
+    text-align: center;
+  }
+
+
+
+  .bsc-network-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .bsc-network-card {
+    width: 90%;
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .bsc-network-title {
+    font-weight: bold;
+    font-size: 18px;
+    color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    padding: 8px;
+    cursor: pointer;
+    background: linear-gradient(to right, #4CBFFF, #FF4EE1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: none;
+  }
+  .bsc-network-title img{
+    width: 20px;
+  }
+  
+  .bsc-network-buttons {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+  }
+  .bsc-network-button {
+    background-color: #4CBFFF;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 18px;
+    color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    padding: 8px;
+    flex: 1;
+    border: none;
+    margin-bottom: 20px;
+  }
+
+  .presale-input{
+    width: 90%;
+   
+  }
+  .presale-input label{
+    font-size: 13px;
+    font-weight: bolder;
+  }
+
+  .presale-inp-style{
+    background: #000;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    margin-top: 5px;
+  }
+  .presale-inp-style input{
+    border-bottom: 1px solid aqua;
+    border-top: 1px solid aqua;
+    border-left: 1px solid aqua;
+    border-right: none;
+    background: #021733;
+    padding: 0 30px;
+    color: #fff;
+    font-size: 18px;
+    outline: none;
+    height: 40px;
+    width: 100%;
+    border-radius: 10px 0 0 10px;
+  }
+  .presale-inp-style-img{
+    background: #093a75;
+    height: 40px;
+    border-bottom: 1px solid aqua;
+    border-top: 1px solid aqua;
+    border-right: 1px solid aqua;
+    border-left: none;
+    border-radius: 0 10px 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 10px;
+  }
+
+  .bsc-network-title-bottom {
+    font-weight: bold;
+    font-size: 18px;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    padding: 8px;
+    background: linear-gradient(180deg, rgba(235,0,255,1) 0%, rgba(112,1,100,1) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: none;
+    width: 90%;
+  }
+
+  .bsc-network-title-bottom img{
+    width: 20px;
+  }
+  .presale-copy{
+    
+    padding: 0;
+    margin: 5px 0;
+  }
+
+  .presale-copy span{
+      color: blue;
+  }
+
+
+  /* @media (max-width:1024px) {
+    .PresaleSection-main{
+        flex-direction: column;
+    }
+  } */
+
+  @media (max-width: 768px) {
+    .PresaleSection-main {
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+  
+    .presale-container {
+      width: 100%;
+      max-width: 470px;
+    }
+  
+    .responsive-cat-image {
+      max-width: 80%;
+      margin-top: 20px;
+    }
+  
+    .presale-timer {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+  
+    .bsc-network-buttons {
+      flex-direction: column;
+    }
+  
+    .bsc-network-button {
+      margin-bottom: 10px;
+    }
+  
+    .presale-input label {
+      font-size: 12px;
+    }
+  
+    .presale-inp-style input {
+      font-size: 16px;
+      padding: 0 15px;
+    }
+  }
+  @media (max-width: 630px) {
+    .jumping-cat-right{
+        width: 100vw;
+    }
+    .presale-container{
+        width: 100vw;
+    }
+
+  }
+  
+  @media (max-width: 480px) {
+    .presale-timer-digit {
+      font-size: 18px;
+      height: 40px;
+      width: 40px;
+      background-size: 50px;
+    }
+  
+    .presale-timer-colon {
+      font-size: 20px;
+    }
+  
+    .presale-stats {
+      font-size: 16px;
+    }
+  }

@@ -1,0 +1,75 @@
+.PresaleTiers-container {
+    text-align: center;
+    /* background: url('./background.jpg') no-repeat center center/cover; */
+    padding: 50px 20px;
+    color: white;
+  }
+  
+  .presaleTires-container-h1 {
+    font-size: 5rem;
+    margin-bottom: 10px;
+    font-weight: 500;
+    text-align: center;
+    color: #fff;
+    line-height: 80px;
+  }
+  
+  .presaleTires-container-p {
+    font-size: 2.5rem;
+    margin-top: 0;
+    text-align: center;
+    color: #fff;
+  }
+  
+  .tiers {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 4rem;
+    gap: 40px;
+  }
+  
+  .tier {
+    background: url(../../Images/download.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 10px;
+    padding: 30px;
+    width: 220px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  }
+  
+  .coin-icon {
+    font-size: 2rem;
+  }
+  
+  .tier-title {
+    font-size: 2.8rem;
+    margin: 10px 0;
+  }
+  .tier-title-1{
+    color: red;
+  }
+  .tier-title-2{
+    color: rgb(94, 255, 0);
+  }
+  .tier-title-3{
+    color: rgb(0, 183, 255);
+  }
+  .tier-title-4{
+    color: rgb(255, 0, 247);
+  }  
+  .tier-price {
+    font-size: 1.8rem;
+    margin: 0;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+  }
+  
+  .tier-description {
+    font-size: 1rem;
+    color: #ffffff;
+  }
+  

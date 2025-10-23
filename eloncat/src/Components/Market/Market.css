@@ -1,0 +1,62 @@
+.Market-bridge-utility-section{
+    width: 100%;
+    /* height: 100vh; */
+  }
+  .Market-title{
+    color: #fff;
+    font-size: 4.5rem;
+    text-align: center;
+    margin-top: 5rem;
+  }
+  .Market-same-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+  }
+  .Market-box-mini{
+    margin: 10px 0;
+  }
+  .Market-box-mini h2{
+    color: #fff;
+    font-size: 1.8rem;
+    /* text-align: center; */
+    margin: 10px 0;
+  }
+  .Market-flex-box-containet{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* margin-top: 6rem; */
+  }
+  .Market-right-content{
+    width: 38%;
+    /* background: #000000c8; */
+    /* border-radius: 20px;
+    padding: 20px 50px; */
+  }
+  .Market-right-content p{
+    color: #fff;
+    font-size: 18px;
+    line-height: 26px;
+    margin: 0;
+  }
+  
+  @media (max-width:1250px) {
+    .Market-flex-box-containet{
+      flex-direction: column;
+    }
+  }
+  @media (max-width:730px) {
+    .Market-right-content{
+      width: 80%;
+    }
+  }
+  @media (max-width:530px) {
+    .Market-right-content{
+      width: 100%;
+      border-radius: 0;
+      text-align: center;
+      padding-right: 20px;
+    }
+  }
